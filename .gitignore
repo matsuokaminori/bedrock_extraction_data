@@ -16,6 +16,8 @@ eggs/
 .eggs/
 lib/
 lib64/
+!hourly_journal/lib/
+!hourly_journal/lib/**
 parts/
 sdist/
 var/
